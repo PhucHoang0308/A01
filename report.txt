@@ -1,0 +1,30 @@
+BÁO CÁO ĐÃ HIỆU CHỈNH — BÀI 1
+
+orders.csv có 50 bản ghi dữ liệu. Sau khi giữ dòng đầu tiên của mỗi order_id,
+chỉ tính đơn COMPLETED, loại dữ liệu không hợp lệ theo thứ tự ưu tiên đề bài và
+quy đổi USD theo tỷ giá 24.100 VND/USD, có 20 đơn hợp lệ và 30 dòng bị loại.
+
+Tổng doanh thu hợp lệ: 8.796.100 VND.
+Số dòng bị loại theo lý do: STATUS 22; DUPLICATE 5; MISSING_AMOUNT 1;
+NEGATIVE_AMOUNT 1; CURRENCY 1.
+
+Doanh thu theo khách hàng:
+C01: 1.240.000 VND
+C02: 1.890.000 VND
+C03: 1.440.000 VND
+C04: 1.210.000 VND
+C05: 1.210.000 VND
+C06: 440.000 VND
+C07: 1.366.100 VND
+
+Khách hàng có doanh thu cao nhất là C02 với 1.890.000 VND. Đây chỉ là doanh thu,
+không phải lợi nhuận. Dữ liệu hiện có không đủ để xác định khách hàng có lợi
+nhuận cao nhất hoặc kết luận nên cấp toàn bộ ngân sách ưu đãi cho C02. Cần thêm
+giá vốn, chi phí phục vụ đơn hàng và dữ liệu về hiệu quả tăng thêm của chiến dịch
+trước khi đưa ra quyết định phân bổ ngân sách.
+
+Báo cáo nháp đã cộng trực tiếp amount của các dòng mà không lọc trạng thái,
+trùng lặp, dữ liệu sai hoặc quy đổi USD; vì vậy số 20.600.142 VND không phải
+doanh thu hợp lệ theo quy tắc đề bài. Chi tiết dòng bị loại nằm trong
+excluded.csv; các đơn hợp lệ và tổng hợp doanh thu nằm trong clean.csv và
+summary.json.
